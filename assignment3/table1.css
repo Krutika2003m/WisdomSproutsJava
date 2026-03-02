@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background:whitesmoke;
+    padding: 40px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 700px;
+    margin: auto;
+}
+
+th, td {
+    border: 2px solid rgb(161, 100, 100);
+    padding: 10px;
+    text-align: center;
+    font-size: 18px;
+}
+
+th {
+    background: #40c9c6;
+    font-weight: bold;
+}
+
+.subhead {
+    background:orange;
+}

@@ -1,0 +1,108 @@
+body {
+   background-color: none;
+   margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+     padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+
+.main-title {
+    color: white;
+    margin: 30px 0;
+    border-color: black;
+}
+
+
+.list-container {
+    background: #fff;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+     padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+
+.card {
+    background-color: white;
+    width: 200px;
+   overflow: hidden;
+   margin-top: none;
+   
+}
+
+
+.card h2 {
+    color: white;
+    padding: 15px;
+    margin: 0;
+}
+
+
+.fruits h2 {
+    background-color:rgb(114, 181, 12);
+    align:center;
+}
+
+.vegetables h2 {
+    background-color:rgb(141, 141, 224);
+     align:center;
+}
+
+.groceries h2 {
+    background-color: rgb(240, 104, 127);
+     align:center;
+}
+
+
+ol, ul {
+    text-align: left;
+    padding: px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    text-align:left;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style-type: disc;
+}
+
+ul ul {
+    list-style-type: circle;
+    margin-left: 25px;
+}
+
+ul ul ul {
+    list-style-type: square;
+    margin-left: 25px;
+}
+
+li {
+    margin: 6px 0;
+}
+
+a {
+    text-decoration: none;
+    color: blue;
+}
+
+a:hover {
+    text-decoration: underline;
+}
